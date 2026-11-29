@@ -1,0 +1,14 @@
+CREATE DATABASE IF NOT EXISTS bible_study_tracker
+  CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE bible_study_tracker;
+
+CREATE TABLE IF NOT EXISTS BibleStudy (
+  StudyID INT NOT NULL AUTO_INCREMENT,
+  Title VARCHAR(100) NOT NULL,
+  ScriptureReference VARCHAR(100) NOT NULL,
+  Topic VARCHAR(100) NOT NULL DEFAULT '',
+  StudyDate DATE NOT NULL,
+  Notes TEXT NOT NULL,
+  IsComplete BOOLEAN NOT NULL DEFAULT FALSE,
+  PRIMARY KEY (StudyID)
+);
